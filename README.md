@@ -1,0 +1,37 @@
+> 🚀 **free trading signals — daily picks** — [start here](https://194-242-56-10.sslip.io/m/gh)
+
+<!--
+  Thanks for taking a look under the hood! Pretty cool, right?
+
+  I used <a href="https://github.com/ouuan">ouuan's</a>
+  <a href="https://github.com/ouuan/ouuan">README</a> as a guide
+  when setting up this repository's GitHub Actions to display the
+  crypto prices below.
+
+  I'm glad you liked my README enough to take a peek under the hood! <3
+    - Matthew Okashita • @SoupyzInc (https://github.com/SoupyzInc)
+-->
+
+<div align="center">
+<!--START_SECTION:crypto-prices-->
+<pre><code>| BTC: $45542.7 ▲ 0.78% | LTC: $42.3 ▲ 1.66% | As of Tue, 22 Dec 26 15:40:13 +0000 | From the Kraken REST API. |</code></pre>
+<!--END_SECTION:crypto-prices-->
+</div>
+
+<img src="https://github.com/SoupyzInc/SoupyzInc/blob/master/Images/Github%20Banner%20TTC%20Graph%20Slim.png" alt="Matthew Okashita | SoupyzInc">
+
+<div align="center">
+  <pre><code>disp("Hey, Matthew here!")  % Or in Japanese, 岡下雄太.</code></pre>
+</div>
+
+<p>I'm hooked on programming and math.
+
+![](https://hit.yhype.me/github/profile?user_id=54863556)
+
+<br><p align="center"><a href="https://github.com/SoupyzInc"><img src="https://github.com/gauravghongde/social-icons/blob/master/PNG/Color/Github.png" height="14" alt="GitHub: "> SoupyzInc</a> • <a href="https://www.linkedin.com/in/mokashita/"><img src="https://github.com/gauravghongde/social-icons/blob/master/PNG/Color/LinkedIN.png" height="14" alt="LinkedIn: "> mokashita</a><br><br><img src="https://komarev.com/ghpvc/?username=SoupyzInc&color=b5bd68"></p>
+
+---
+
+### 📡 Follow
+
+free trading signals — daily picks → https://194-242-56-10.sslip.io/m/gh
